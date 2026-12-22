@@ -1,8 +1,8 @@
 class Gitang < Formula
   desc "Native macOS Git client with a live command log"
   homepage "https://github.com/manocode-works/Gitang"
-  url "https://github.com/manocode-works/Gitang/releases/download/v0.1.1/gitang-0.1.1.tar.gz"
-  sha256 "19527a3fd92d38c48da429c0180a933e2df267d60c0578be25abb2d3e184d22f"
+  url "https://github.com/manocode-works/Gitang/releases/download/v0.1.2/gitang-0.1.2.tar.gz"
+  sha256 "a8433cf05055aa6b8399ecd2126bc0435a0382a08d32b68249dc00d2a05ab499"
   license :cannot_represent
 
   depends_on arch: :arm64
