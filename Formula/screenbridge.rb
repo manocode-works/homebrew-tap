@@ -1,8 +1,8 @@
 class Screenbridge < Formula
   desc "Share and control a Mac display over a local network"
   homepage "https://github.com/manocode-works/ScreenBridge"
-  url "https://github.com/manocode-works/ScreenBridge/releases/download/v0.2.11/screenbridge-0.2.11.tar.gz"
-  sha256 "ebb197123ae2558a1c9d0591c305632a74ea217cfc72118797b29f5c3da41416"
+  url "https://github.com/manocode-works/ScreenBridge/releases/download/v0.2.12/screenbridge-0.2.12.tar.gz"
+  sha256 "4d07f18d0b4813535153ba975ab428d1d992e1215043b959a25a9c1b697cf352"
   license :cannot_represent
 
   depends_on :macos
