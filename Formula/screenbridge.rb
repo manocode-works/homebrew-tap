@@ -9,6 +9,11 @@ class Screenbridge < Formula
   depends_on xcode: ["26.0", :build]
 
   def install
+    # Homebrew already sandboxes the build. SwiftUI's built-in @State macro
+    # cannot start a nested sandbox on macOS with Xcode 27.
+    config = buildpath/"Homebrew.xcconfig"
+    config.write "OTHER_SWIFT_FLAGS = $(inherited) -Xfrontend -disable-sandbox\n"
+    ENV["XCODE_XCCONFIG_FILE"] = config.to_s
     system "./build-app.sh"
     libexec.install ".build/DerivedData/Build/Products/Release/ScreenBridge.app"
     (bin/"screenbridge").write <<~SH
