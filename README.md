@@ -2,7 +2,7 @@
 
 ## Gitang
 
-Install [Gitang](https://github.com/manocode-works/Gitang) on an Apple Silicon Mac with macOS 14 or later and the Xcode Command Line Tools.
+Install [Gitang](https://github.com/manocode-works/Gitang) on an Intel or Apple Silicon Mac with macOS 14 or later and the Xcode Command Line Tools.
 
 ```sh
 brew install manocode-works/tap/gitang
